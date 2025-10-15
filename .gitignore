@@ -1,0 +1,83 @@
+# ===========================================
+# 📦 SmoothTable.js - .gitignore
+# ===========================================
+
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build & Dist files
+dist/*.map
+dist/*.log
+dist/*.tmp
+dist/*.bak
+
+# Temporary or system files
+*.tmp
+*.bak
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# IDE & Editor configs
+.vscode/
+.idea/
+*.code-workspace
+
+# OS-specific
+.DS_Store
+ehthumbs.db
+Icon?
+desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Cache
+.cache/
+.temp/
+coverage/
+*.coverage
+
+# Example environments
+examples/**/vendor/
+examples/**/node_modules/
+examples/**/composer.lock
+examples/**/.env
+examples/**/.env.local
+examples/**/.DS_Store
+
+# Demo build files
+demo/assets/js/*.map
+demo/assets/js/*.log
+demo/assets/css/*.map
+demo/assets/css/*.log
+
+# Local test files
+test/
+tests/
+__tests__/
+coverage/
+.env
+.env.local
+
+# Distribution archives
+*.zip
+*.tar.gz
+*.7z
+*.rar
+
+# Package manager locks (optional)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Generated documentation
+docs/.vitepress/dist/
+docs/.cache/
+docs/build/

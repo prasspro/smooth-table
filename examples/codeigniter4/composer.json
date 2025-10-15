@@ -1,0 +1,9 @@
+{
+  "require": {
+    "php": ">=7.4",
+    "codeigniter4/framework": "^4.5"
+  },
+  "require-dev": {
+    "codeigniter4/devkit": "^1.0"
+  }
+}

@@ -1,0 +1,62 @@
+smooth-table/
+├── demo/
+│   ├── index.html
+│   └── assets/
+│       ├── css/
+│       │   └── demo.css
+│       └── js/
+│           └── server-side.js
+│           └── smooth-table.min.js
+├── dist/
+│   ├── smooth-table.js
+│   ├── users.json
+├── examples/
+│   ├── codeigniter4/
+│   │   ├── app/
+│   │   │   ├── Controllers/
+│   │   │   │   └── UserController.php
+│   │   │   ├── Models/
+│   │   │   │   └── UserModel.php
+│   │   │   └── Views/
+│   │   │       └── users/
+│   │   │           ├── list.php
+│   │   │           └── table.php
+│   │   ├── public/
+│   │   │   ├── smooth-table.js
+│   │   │   ├── smooth-table.min.js
+│   │   │   └── users.json
+│   │   ├── composer.json
+│   │   └── README.md
+│   └── laravel/
+│       ├── app/
+│       │   ├── Http/
+│       │   │   └── Controllers/
+│       │   │       └── UserController.php
+│       │   └── Models/
+│       │       └── User.php
+│       ├── database/
+│       │   └── seeders/
+│       │       └── UserSeeder.php
+│       ├── resources/
+│       │   └── views/
+│       │       └── users/
+│       │           ├── index.blade.php
+│       │           └── table.blade.php
+│       ├── routes/
+│       │   └── web.php
+│       ├── public/
+│       │   ├── smooth-table.js
+│       │   └── users.json
+│       ├── composer.json
+│       └── README.md
+├── docs/
+│   ├── api.md
+│   └── integration.md
+├── src/
+│   ├── smooth-table.js
+│   ├── users.json
+├── .gitignore
+├── CHANGELOG.md
+├── LICENSE
+├── package.json
+├── README.md

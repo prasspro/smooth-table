@@ -1,0 +1,16 @@
+{
+	"name": "smooth-table",
+	"version": "1.0.0",
+	"description": "Interactive JavaScript table library with sorting, filtering, pagination, and export",
+	"main": "smooth-table",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": ["smooth-table", "datatable", "javascript", "ajax", "export", "pagination", "opensource"],
+	"author": "DANANG SIGIT PRASETYA",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/prasspro/smooth-table"
+	}
+}
